@@ -33,7 +33,7 @@ st.table(student_data)
 
 name = st.text_input('你的名字：', 'whatever')
 st.write(f'您的名字是：{name}')
-psd = st.text_input('你的名字：', type='password')
+psd = st.text_input('你的密码：', type='password')
 
 gender = st.radio('请输入您的性别：', ['男', '女', '未知'])
 st.write('您的性别是：', gender)
